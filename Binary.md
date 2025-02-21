@@ -26,7 +26,7 @@ A (4) digit binary number is represented in the same way as a decimal number:
 
 |  2<sup>3</sup>  |  2<sup>2</sup>  |  2<sup>1</sup>  |  2<sup>0</sup>  |
 
-You can calculate to decimal value of the binary number 1011 as follow:
+You can calculate to decimal value of the binary number **`1011`** as follow:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 * 2<sup>0</sup> = 1
 
