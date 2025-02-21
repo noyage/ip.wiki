@@ -28,12 +28,12 @@ A (4) digit binary number is represented in the same way as a decimal number:
 
 You can calculate to decimal value of the binary number 1011 as follow:
 
-1 * 2<sup>0</sup> = 1
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 * 2<sup>0</sup> = 1
 
-1 * 2<sup>1</sup> = 2
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 * 2<sup>1</sup> = 2
 
-0 * 2<sup>2</sup> = 0
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0 * 2<sup>2</sup> = 0
 
-1 * 2<sup>3</sup> = 8
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 * 2<sup>3</sup> = 8
 
 8 + 0 + 2 + 1 = 11
