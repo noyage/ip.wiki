@@ -1,5 +1,7 @@
 ## Decimal numbers - Base 10
 
+Called Base 10 because you can have 10 values in each column: 0 - 9.
+
 Take a decimal number like 347.
 
 Broken down this number is really: 300 + 40 + 7 = 347
