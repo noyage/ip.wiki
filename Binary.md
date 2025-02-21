@@ -18,4 +18,6 @@ The left most column as
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**3 * 10<sup>2</sup> = 300**
 
+## Binary Numbers (Base 2)
+
 10<sup>0</sup>
