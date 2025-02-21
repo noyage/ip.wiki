@@ -2,9 +2,7 @@
 
 Take a decimal number like 347.
 
-Broken down this number is really:
-
-300 + 40 + 7 = 347
+Broken down this number is really: 300 + 40 + 7 = 347
 
 The right most column can be thought of as 7 * 10<sup>0</sup> = 7
 
