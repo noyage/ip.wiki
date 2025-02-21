@@ -22,7 +22,7 @@ The left most column as
 
 Binary numbers only have 2 digits: 0 or 1
 
-So a 4 digit binary number would have the following:
+A (4) digit binary number is represented in the same way as a decimal number:
 
 | 2<sup>3</sup> | 2<sup>2</sup> | 2<sup>1</sup> | 2<sup>0</sup> |
 
