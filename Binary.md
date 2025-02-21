@@ -1,4 +1,4 @@
-## Decimal numbers - Base 10
+## Decimal numbers (Base 10)
 
 Called Base 10 because you can have 10 values in each column: 0 - 9.
 
@@ -20,4 +20,8 @@ The left most column as
 
 ## Binary Numbers (Base 2)
 
-10<sup>0</sup>
+Binary numbers only have 2 digits: 0 or 1
+
+So a 4 digit binary number would have the following:
+
+2<sup>3</sup> | 2<sup>2</sup> | 2<sup>1</sup> | 2<sup>0</sup> |
