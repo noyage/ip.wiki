@@ -8,15 +8,15 @@ Broken down this number is really: 300 + 40 + 7 = 347
 
 The right most column can be thought of as 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **7 * 10<sup>0</sup> = 7**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 7 * 10<sup>0</sup> = 7
 
 The middle column as
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**4 * 10<sup>1</sup> = 40**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4 * 10<sup>1</sup> = 40
 
 The left most column as
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**3 * 10<sup>2</sup> = 300**
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3 * 10<sup>2</sup> = 300
 
 ## Binary Numbers (Base 2)
 
