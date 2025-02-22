@@ -40,9 +40,30 @@ You can calculate to decimal value of the binary number **`1011`** as follow:
 
 ## Hexadecimal
 * A more concise way to represent binary digits
-* Base 16
-* Uses digits 0 - F
-* prefix of `0x` indicates hex (instead of 9A you typically see `0x9A`)
+* Base 16 uses 16 values before starting a new column
+```
+  +---------+------+
+  | Decimal |  Hex |
+  +---------+------+
+  |    0    |   0  |
+  |    1    |   1  |
+  |    2    |   2  |
+  |    3    |   3  |
+  |    4    |   4  |
+  |    5    |   5  |
+  |    6    |   6  |
+  |    7    |   7  |
+  |    8    |   8  |
+  |    9    |   9  |
+  |   10    |   A  |
+  |   11    |   B  |
+  |   12    |   C  |
+  |   13    |   D  |
+  |   14    |   E  |
+  |   15    |   F  |
+  +---------+------+
+
+* prefix of `0x` indicates hex (instead of `9A` you typically see `0x9A`)
 * 8 bits
   * Min/Max in binary: 00000000 - 11111111
   * Min/Max in decimal: 0-255 (2<sup>8</sup> = 256 but starts at zero)
