@@ -42,5 +42,15 @@ You can calculate to decimal value of the binary number **`1011`** as follow:
 * A more concise way to represent binary digits
 * Base 16
 * Uses digits 0 - F
+* leading `0x` indicates hex
+* 8 bits can be represented by 2 digits as opposed to 3 decimal digits:
+  * 0 - 255 (2<sup>8</sup> = 256 but starts at zero) --> 0x00 - 0xFF
 
-8 bits can be represented by 2 digits as opposed to 3 decimal digits: 0 - 255 (2<sup>8</sup> = 256 but starts at zero)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0000 0000 = 0x00
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1111 1111 = 0xFF
+
+### IP address example
+* Decimal : 192.168.1.58
+* Binary : 11000000.10101000.00000001.111010
+* Hex : C0.A8.01.3A
+
