@@ -37,3 +37,10 @@ You can calculate to decimal value of the binary number **`1011`** as follow:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 * 2<sup>3</sup> = 8
 
 8 + 0 + 2 + 1 = 11
+
+## Hexadecimal
+* A more concise way to represent binary digits
+* Base 16
+* Uses digits 0 - F
+
+8 bits can be represented by 2 digits as opposed to 3 decimal digits: 0 - 255 (2<sup>8</sup> = 256 but starts at zero)
