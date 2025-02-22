@@ -17,3 +17,5 @@
 ## Test questions
 * network certification exams will typically ask you to calculate bytes per second if you know a line's bits per second speed
   * how long will it take to transfer a 50 megabyte file is your internet connection is 200 Mbps?
+
+![calculate_transfer_time.jpg](https://github.com/noyage/ip/blob/main/calculate_transfer_time.jpg)
