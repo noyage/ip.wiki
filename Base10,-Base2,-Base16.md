@@ -42,9 +42,11 @@ You can calculate to decimal value of the binary number **`1011`** as follow:
 * A more concise way to represent binary digits
 * Base 16
 * Uses digits 0 - F
-* leading `0x` indicates hex
-* 8 bits can be represented by 2 digits as opposed to 3 decimal digits:
-  * 0 - 255 (2<sup>8</sup> = 256 but starts at zero) --> 0x00 - 0xFF
+* prefix of `0x` indicates hex (instead of 9A you typically see `0x9A`)
+* 8 bits
+  * Min/Max in binary: 00000000 - 11111111
+  * Min/Max in decimal: 0-255 (2<sup>8</sup> = 256 but starts at zero)
+  * Min/Max in hexadecimal: 00-FF
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 0000 0000 = 0x00
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1111 1111 = 0xFF
