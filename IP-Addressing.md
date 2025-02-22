@@ -7,3 +7,4 @@
 ### IP addresses have 2 parts
 * Network number and Host number
 * For example, you might have `192.168.1.45` which lives on the network `192.168.1.0` and the host portion is `45`.
+* The **netmask** determines how many bits are devoted to the network and how many are devoted to the host.
