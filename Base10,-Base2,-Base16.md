@@ -42,26 +42,26 @@ You can calculate to decimal value of the binary number **`1011`** as follow:
 * A more concise way to represent binary digits
 * Base 16 uses 16 values before starting a new column
 ```
-  +---------+------+
-  | Decimal |  Hex |
-  +---------+------+
-  |    0    |   0  |
-  |    1    |   1  |
-  |    2    |   2  |
-  |    3    |   3  |
-  |    4    |   4  |
-  |    5    |   5  |
-  |    6    |   6  |
-  |    7    |   7  |
-  |    8    |   8  |
-  |    9    |   9  |
-  |   10    |   A  |
-  |   11    |   B  |
-  |   12    |   C  |
-  |   13    |   D  |
-  |   14    |   E  |
-  |   15    |   F  |
-  +---------+------+
+  +---------+--------+------+
+  | Decimal | Binary |  Hex |
+  +---------+--------+------+
+  |    0    |  0000  |   0  |
+  |    1    |  0001  |   1  |
+  |    2    |  0010  |   2  |
+  |    3    |  0011  |   3  |
+  |    4    |  0100  |   4  |
+  |    5    |  0101  |   5  |
+  |    6    |  0110  |   6  |
+  |    7    |  0111  |   7  |
+  |    8    |  1000  |   8  |
+  |    9    |  1001  |   9  |
+  |   10    |  1010  |   A  |
+  |   11    |  1011  |   B  |
+  |   12    |  1100  |   C  |
+  |   13    |  1101  |   D  |
+  |   14    |  1110  |   E  |
+  |   15    |  1111  |   F  |
+  +---------+--------+------+
 ```
 
 * prefix of `0x` indicates hex (instead of `9A` you typically see `0x9A`)
