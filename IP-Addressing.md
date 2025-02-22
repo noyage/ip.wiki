@@ -29,4 +29,3 @@
 
 ## Example `/24`
 ![192-168-56-net.png](https://github.com/noyage/ip/blob/main/192-168-56-net.png)
-![192-168-56-net.png](https://github.com/noyage/ip/blob/main/192-168-56-net.png)
