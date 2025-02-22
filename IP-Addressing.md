@@ -26,3 +26,5 @@
 * `/8`
 * first 8 bits for networks, last 24 bits for hosts
 * tons of hosts on a network
+
+## Example `/24`
