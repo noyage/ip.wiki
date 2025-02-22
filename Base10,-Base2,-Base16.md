@@ -50,6 +50,7 @@ You can calculate to decimal value of the binary number **`1011`** as follow:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1111 1111 = 0xFF
 
 ### IP address example
+* IP addrress is 32 bits (typically written as (4) 8-bit values
 ```
     Decimal : 192.168.1.58
     Binary  : 11000000.10101000.00000001.111010
