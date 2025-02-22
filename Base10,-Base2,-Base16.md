@@ -62,6 +62,7 @@ You can calculate to decimal value of the binary number **`1011`** as follow:
   |   14    |   E  |
   |   15    |   F  |
   +---------+------+
+```
 
 * prefix of `0x` indicates hex (instead of `9A` you typically see `0x9A`)
 * 8 bits
